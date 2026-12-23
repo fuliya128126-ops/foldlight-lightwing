@@ -1,0 +1,118 @@
+{
+  "mix_subtract_stems_max_abs": 0,
+  "shared_format": "Original stereo PCM24 at 48000 Hz. No external audio sources.",
+  "byte_identical_to_second_run": true,
+  "files": {
+    "Score": {
+      "sha256": "4c10bb70973bd8b5635dea2ca4d32b2c61bd59fef1c207c3c4b9f3f281f172cf",
+      "declared_duration_s": 10,
+      "stereo_samples": 480000,
+      "peak_dBFS": -1.86,
+      "rms_dBFS": -17.6742,
+      "stereo_correlation": 0.89911
+    },
+    "Air": {
+      "sha256": "082e7eb38e406bc4a78eae054b2e771252c8647723f64a64373156b1ce4d9249",
+      "declared_duration_s": 10,
+      "stereo_samples": 480000,
+      "peak_dBFS": -15.8215,
+      "rms_dBFS": -34.7864,
+      "stereo_correlation": 0.66724
+    },
+    "Mechanism": {
+      "sha256": "3976200f9af5b2922af7374dd50432a749208575631bf859b8de16db7de50a50",
+      "declared_duration_s": 10,
+      "stereo_samples": 480000,
+      "peak_dBFS": -7.8055,
+      "rms_dBFS": -35.004,
+      "stereo_correlation": 0.90097
+    },
+    "Mix": {
+      "sha256": "d263154e75eba0eab87e2ff2753b71dca3b7e953621ac2b0f2d436a2c0d37609",
+      "declared_duration_s": 10,
+      "stereo_samples": 480000,
+      "peak_dBFS": -1.9573,
+      "rms_dBFS": -17.5151,
+      "stereo_correlation": 0.89549
+    }
+  },
+  "mechanical_anchors": [
+    {
+      "frame": 16,
+      "start_sample": 30000,
+      "cue_sec": 0.625,
+      "first_frame_peak_offset_ms": 1.167,
+      "first_frame_peak_dBFS": -10.5928
+    },
+    {
+      "frame": 82,
+      "start_sample": 162000,
+      "cue_sec": 3.375,
+      "first_frame_peak_offset_ms": 4.729,
+      "first_frame_peak_dBFS": -12.974
+    },
+    {
+      "frame": 88,
+      "start_sample": 174000,
+      "cue_sec": 3.625,
+      "first_frame_peak_offset_ms": 0.417,
+      "first_frame_peak_dBFS": -19.5105
+    },
+    {
+      "frame": 114,
+      "start_sample": 226000,
+      "cue_sec": 4.70833333,
+      "first_frame_peak_offset_ms": 5.25,
+      "first_frame_peak_dBFS": -18.4581
+    },
+    {
+      "frame": 151,
+      "start_sample": 300000,
+      "cue_sec": 6.25,
+      "first_frame_peak_offset_ms": 0.271,
+      "first_frame_peak_dBFS": -17.7022
+    },
+    {
+      "frame": 223,
+      "start_sample": 444000,
+      "cue_sec": 9.25,
+      "first_frame_peak_offset_ms": 10.5,
+      "first_frame_peak_dBFS": -7.8055
+    }
+  ],
+  "wing_anchors": [
+    {
+      "frame": 114,
+      "start_sample": 226000,
+      "cue_sec": 4.70833333,
+      "first_frame_peak_offset_ms": 38.833,
+      "first_frame_peak_dBFS": -26.5086
+    },
+    {
+      "frame": 124,
+      "start_sample": 246000,
+      "cue_sec": 5.125,
+      "first_frame_peak_offset_ms": 31.646,
+      "first_frame_peak_dBFS": -27.5418
+    },
+    {
+      "frame": 136,
+      "start_sample": 270000,
+      "cue_sec": 5.625,
+      "first_frame_peak_offset_ms": 40.792,
+      "first_frame_peak_dBFS": -28.3757
+    },
+    {
+      "frame": 147,
+      "start_sample": 292000,
+      "cue_sec": 6.08333333,
+      "first_frame_peak_offset_ms": 39.854,
+      "first_frame_peak_dBFS": -29.0923
+    }
+  ],
+  "ebur128_integrated_LUFS": -16.3,
+  "ebur128_true_peak_dBTP": -2.0,
+  "ebur128_loudness_range_LU": 2.8,
+  "test_aac_320k_LUFS": -16.3,
+  "test_aac_320k_true_peak_dBTP": -2.0
+}

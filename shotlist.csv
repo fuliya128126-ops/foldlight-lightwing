@@ -1,0 +1,2 @@
+shot,scene,project,camera,first_frame,last_frame,frame_count,fps,duration_seconds,width,height,image_type,folder,opening,flat,hold_105,closed
+SH010,SH010 | FoldLight,01_project/FoldLight.blend,CAM_SH010 | unbroken sweep,1,240,240,24,10.000,1920,1080,PNG RGB 16,04_render/SH010,16-82,82-88,114-151,223-240

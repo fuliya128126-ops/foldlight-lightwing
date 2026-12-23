@@ -1,0 +1,13 @@
+{
+  "method": "All 240 master frames vs. PNG series. FFmpeg area downscale, 240 x 135 RGB8. MAE = mean absolute channel error. Local match within 2 frames.",
+  "frames": 240,
+  "min_adjacent_MAE": 0.43959,
+  "max_adjacent_MAE": 12.11551,
+  "largest_adjacent_change_at": 25,
+  "min_frame_mean_rgb": 27.87364,
+  "max_frame_mean_rgb": 47.07279,
+  "max_corresponding_MAE": 2.50738,
+  "average_corresponding_MAE": 2.20743,
+  "changed_neighbors": 239,
+  "closest_frame_mismatches": []
+}

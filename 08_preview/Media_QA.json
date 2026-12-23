@@ -1,0 +1,259 @@
+{
+  "edition": "Lightwing",
+  "comparison_frames": [
+    1,
+    82,
+    114,
+    120,
+    132,
+    151,
+    223,
+    240
+  ],
+  "shot": "SH010",
+  "frame_numbering": "one-based",
+  "png": {
+    "first": "0001.png",
+    "last": "0240.png",
+    "count": 240,
+    "decoded": 240,
+    "bytes": 1493062978,
+    "width": 1920,
+    "height": 1080,
+    "format": "RGB",
+    "bits_per_channel": 16,
+    "contiguous": true,
+    "crc_verified": true
+  },
+  "master": {
+    "video": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "duration": "10.000000",
+      "start_time": "0.000000",
+      "nb_read_frames": "240",
+      "color_range": "tv",
+      "color_space": "bt709"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "duration": "10.000000",
+      "start_time": "0.000000",
+      "nb_read_frames": "469",
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 0
+    }
+  },
+  "mix": {
+    "codec_name": "pcm_s24le",
+    "r_frame_rate": "0/0",
+    "avg_frame_rate": "0/0",
+    "duration": "10.000000",
+    "nb_read_frames": "118",
+    "sample_rate": "48000",
+    "channels": 2,
+    "bits_per_sample": 24
+  },
+  "sync": {
+    "method": "Stereo summed FFT cross-correlation, +/- 0.5 s. Positive offset means audio is late relative to the mix placed at frame 1.",
+    "input_per_channel": 480000,
+    "master_per_channel": 480256,
+    "sample_rate": 48000,
+    "extra_decoded_samples_per_channel": 256,
+    "lag_samples": 0,
+    "stream_origin_delta_samples": 0.0,
+    "offset_ms": 0.0,
+    "normalized_peak": 0.9999963,
+    "mix_peak_dbfs": -1.957
+  },
+  "rerender_rgb16": [
+    {
+      "frame": 1,
+      "mean_abs": 2.672603,
+      "p99_abs": 46.0,
+      "max_abs": 172,
+      "equivalent_8bit_mae": 0.010399
+    },
+    {
+      "frame": 82,
+      "mean_abs": 2.987664,
+      "p99_abs": 52.0,
+      "max_abs": 301,
+      "equivalent_8bit_mae": 0.011625
+    },
+    {
+      "frame": 114,
+      "mean_abs": 2.727744,
+      "p99_abs": 47.0,
+      "max_abs": 241,
+      "equivalent_8bit_mae": 0.010614
+    },
+    {
+      "frame": 120,
+      "mean_abs": 2.617467,
+      "p99_abs": 47.0,
+      "max_abs": 275,
+      "equivalent_8bit_mae": 0.010185
+    },
+    {
+      "frame": 132,
+      "mean_abs": 2.565849,
+      "p99_abs": 47.0,
+      "max_abs": 305,
+      "equivalent_8bit_mae": 0.009984
+    },
+    {
+      "frame": 151,
+      "mean_abs": 2.771623,
+      "p99_abs": 47.0,
+      "max_abs": 236,
+      "equivalent_8bit_mae": 0.010785
+    },
+    {
+      "frame": 223,
+      "mean_abs": 3.403662,
+      "p99_abs": 60.0,
+      "max_abs": 147,
+      "equivalent_8bit_mae": 0.013244
+    },
+    {
+      "frame": 240,
+      "mean_abs": 2.978894,
+      "p99_abs": 56.0,
+      "max_abs": 147,
+      "equivalent_8bit_mae": 0.011591
+    }
+  ],
+  "master_vs_png_rgb8": [
+    {
+      "frame": 1,
+      "mean_abs": 1.48271,
+      "signed_bias_rgb": [
+        -0.77871,
+        -1.4677,
+        -0.94882
+      ]
+    },
+    {
+      "frame": 44,
+      "mean_abs": 1.64102,
+      "signed_bias_rgb": [
+        -0.68636,
+        -1.51315,
+        -0.91497
+      ]
+    },
+    {
+      "frame": 82,
+      "mean_abs": 2.22814,
+      "signed_bias_rgb": [
+        -0.55486,
+        -1.51908,
+        -0.7018
+      ]
+    },
+    {
+      "frame": 114,
+      "mean_abs": 1.50367,
+      "signed_bias_rgb": [
+        -0.57578,
+        -1.51212,
+        -0.82741
+      ]
+    },
+    {
+      "frame": 120,
+      "mean_abs": 1.63478,
+      "signed_bias_rgb": [
+        -0.59105,
+        -1.53054,
+        -0.78436
+      ]
+    },
+    {
+      "frame": 132,
+      "mean_abs": 1.55464,
+      "signed_bias_rgb": [
+        -0.60038,
+        -1.51467,
+        -0.8233
+      ]
+    },
+    {
+      "frame": 151,
+      "mean_abs": 1.55184,
+      "signed_bias_rgb": [
+        -0.6334,
+        -1.54731,
+        -0.82049
+      ]
+    },
+    {
+      "frame": 182,
+      "mean_abs": 1.53092,
+      "signed_bias_rgb": [
+        -0.64106,
+        -1.52935,
+        -0.82557
+      ]
+    },
+    {
+      "frame": 223,
+      "mean_abs": 1.42211,
+      "signed_bias_rgb": [
+        -0.65922,
+        -1.5073,
+        -0.78467
+      ]
+    },
+    {
+      "frame": 240,
+      "mean_abs": 1.36755,
+      "signed_bias_rgb": [
+        -0.61486,
+        -1.49356,
+        -0.85796
+      ]
+    }
+  ],
+  "preview": {
+    "video": {
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "duration": "10.000000",
+      "start_time": "0.000000",
+      "nb_read_frames": "240",
+      "color_range": "tv",
+      "color_space": "bt709"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "duration": "10.005000",
+      "start_time": "0.000000",
+      "nb_read_frames": "469",
+      "sample_rate": "48000",
+      "channels": 2,
+      "bits_per_sample": 0
+    }
+  },
+  "summary": {
+    "max_independent_mae_on_255": 0.013244,
+    "max_video_mae_on_255": 2.22814,
+    "audio_offset_ms": 0.0,
+    "correlation": 0.9999963
+  },
+  "comparison_notes": "Per-channel pixel errors. RGB16 from ffmpeg rgb48le for PNGs; RGB8 from ffmpeg rgb24 for video compared to PNG / 257. JPEG contact sheets for viewing only."
+}

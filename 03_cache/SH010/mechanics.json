@@ -1,0 +1,42 @@
+{
+  "version": "4.5.17 LTS",
+  "scene": "SH010 | FoldLight",
+  "root_motion": "fixed pivot; keyed camera with 240 distinct centers",
+  "frames": 240,
+  "hinge_baked_samples": 240,
+  "columns": 93,
+  "rows": 11,
+  "screen_surface_vertices": 1023,
+  "screen_quads": 920,
+  "uv_splits": 0,
+  "flat_angle_deg": 180.0,
+  "hold_deg": [
+    105.0000018566453,
+    105.0000018566453
+  ],
+  "hold_frames": 38,
+  "closure_deg": 5.00895612994077e-06,
+  "camera_centers": 240,
+  "min_rigid_body_separation_bound_mm": 1.259994,
+  "rigid_test": "Evaluated vertices of rigid chassis, ports, controls, cameras and optics projected onto the separating direction. Excludes flexible OLED, spine, butterfly and light effects.",
+  "max_cross_section_arc_length_delta_percent": 0.017505,
+  "section_method": "Across OLED on all 11 rows, sum of edge lengths vs fully open, not local strain.",
+  "min_projected_body_margin_f82_on": 0.06049,
+  "relative_images": [],
+  "external_libraries": 0,
+  "objects": 202,
+  "mesh_objects": 133,
+  "lights": 9,
+  "engine": "CYCLES",
+  "sample_limit": 24,
+  "color": [
+    "AgX",
+    "AgX - Medium High Contrast"
+  ],
+  "edition": "Lightwing",
+  "framing_warnings": [],
+  "framing_note": "Rigid handset only from frame 50. A negative margin indicates cropping. Warnings do not invalidate the motion checks.",
+  "min_projected_body_margin_f50_on": 0.06049,
+  "min_margin_frame_f50_on": 123,
+  "packed_images": []
+}
